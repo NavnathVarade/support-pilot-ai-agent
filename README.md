@@ -4,6 +4,13 @@ Multi-tenant AI customer-support platform. Customers chat with an agent that ans
 
 **Stack:** FastAPI · SQLAlchemy 2 · Alembic · PostgreSQL + pgvector (HNSW, cosine) · LangGraph (Postgres checkpoints, human-in-the-loop) · OpenAI `text-embedding-3-small` behind a provider interface · tiktoken + LangChain `RecursiveCharacterTextSplitter` · optional BGE reranker · React + TypeScript + Vite + Tailwind · Docker · GitHub Actions.
 
+
+## Project Demo
+
+Explore the agent in action.
+
+https://github.com/user-attachments/assets/2b74cd35-d864-4ddc-8646-a14efd8f7e7a
+
 ## Quick start
 ```bash
 cp .env.example .env            # set POSTGRES_PASSWORD and SECRET_KEY
