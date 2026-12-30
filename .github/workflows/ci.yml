@@ -18,7 +18,7 @@ jobs:
       TEST_DATABASE_URL: postgresql+psycopg://sp:sp@localhost:5432/supportpilot_test
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - uses: astral-sh/setup-uv@v6
         with: { enable-cache: true, cache-dependency-glob: "backend/requirements*.txt" }
@@ -64,7 +64,7 @@ jobs:
       RATE_LIMIT_ENABLED: "false"
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - uses: astral-sh/setup-uv@v6
       - uses: actions/setup-node@v4
