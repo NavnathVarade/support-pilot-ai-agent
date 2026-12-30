@@ -1,0 +1,47 @@
+# Local and single-host deployment. Put a TLS-terminating proxy in front for production (docs/DEPLOYMENT.md).
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-supportpilot}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-supportpilot}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-supportpilot} -d ${POSTGRES_DB:-supportpilot}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  migrate:
+    build: ./backend
+    command: ["alembic", "upgrade", "head"]
+    env_file: .env
+    environment: &dburl
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-supportpilot}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-supportpilot}
+    depends_on:
+      db: { condition: service_healthy }
+
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      <<: *dburl
+      UPLOAD_DIR: /app/var/uploads
+      OUTBOX_DIR: /app/var/outbox
+      TRUST_PROXY_HEADERS: "true"
+    volumes: [uploads:/app/var]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports: ["${HTTP_PORT:-8080}:8080"]
+    depends_on: [backend]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  uploads:

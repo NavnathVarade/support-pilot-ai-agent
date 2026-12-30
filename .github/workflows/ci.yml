@@ -1,0 +1,98 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: sp, POSTGRES_PASSWORD: sp, POSTGRES_DB: supportpilot_test }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U sp" --health-interval 5s --health-timeout 3s --health-retries 20
+    defaults: { run: { working-directory: backend } }
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg://sp:sp@localhost:5432/supportpilot_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: astral-sh/setup-uv@v6
+        with: { enable-cache: true, cache-dependency-glob: "backend/requirements*.txt" }
+      - run: uv pip install --system -r requirements-dev.txt
+      - run: ruff check . && ruff format --check .
+      - run: mypy app
+      - run: pytest --cov=app --cov-report=term -q
+      - name: Migrations are in sync with the models
+        run: alembic check
+        env: { DATABASE_URL: "postgresql+psycopg://sp:sp@localhost:5432/supportpilot_test" }
+      - name: Evaluation
+        run: |
+          PGPASSWORD=sp psql -h localhost -U sp -d supportpilot_test -c "CREATE DATABASE supportpilot_eval"
+          python -m eval.run_eval
+      - uses: actions/upload-artifact@v4
+        with: { name: evaluation, path: backend/eval/results/latest.* }
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  e2e:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: sp, POSTGRES_PASSWORD: sp, POSTGRES_DB: supportpilot }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U sp" --health-interval 5s --health-timeout 3s --health-retries 20
+    env:
+      DATABASE_URL: postgresql+psycopg://sp:sp@localhost:5432/supportpilot
+      RATE_LIMIT_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: uv pip install --system -r backend/requirements.txt
+      - run: cd backend && alembic upgrade head && python -m app.cli seed
+      - run: cd backend && nohup uvicorn app.main:app --port 8000 > ../api.log 2>&1 &
+      - run: cd frontend && npm ci && npx playwright install --with-deps chromium
+      - run: cd frontend && nohup npx vite --host 127.0.0.1 > ../vite.log 2>&1 &
+      - run: npx --yes wait-on http://localhost:8000/ready http://localhost:5173 --timeout 60000
+      - run: cd frontend && npx playwright test
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: e2e-failure, path: "frontend/test-results\napi.log" }
+
+  docker:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp .env.example .env
+      - run: docker compose build
+      - run: docker compose up -d --wait
+      - name: Smoke test the full stack through nginx
+        run: |
+          curl -fsS http://localhost:8080/ | grep -q "SupportPilot"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080/api/v1/auth/me)" = "401"
+          docker compose exec -T backend python -m app.cli seed
+          curl -fsS -c jar -H 'Content-Type: application/json' -d '{"email":"admin@acme.example.com","password":"DemoPass123!"}' http://localhost:8080/api/v1/auth/login | grep -q '"role":"ADMIN"'
+      - if: failure()
+        run: docker compose logs

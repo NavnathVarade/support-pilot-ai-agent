@@ -1,0 +1,8 @@
+{
+ "samples": 28,
+ "metrics": {
+  "non_llm_context_precision": 0.982,
+  "non_llm_context_recall": 1.0
+ },
+ "note": "OPENAI_API_KEY not set: LLM-judged metrics (faithfulness) were not run."
+}

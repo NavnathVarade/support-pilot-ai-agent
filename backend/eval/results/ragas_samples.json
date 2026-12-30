@@ -1,0 +1,349 @@
+[
+ {
+  "id": "C001",
+  "user_input": "What is your refund window?",
+  "response": "You can request a refund within 30 days of delivery. [1] Every refund request is reviewed by a team member before it is approved. [1] Approved refunds are returned to the original payment method within 5 to 7 business days. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "30 days"
+ },
+ {
+  "id": "C002",
+  "user_input": "How many days after delivery can I ask for a refund?",
+  "response": "You can request a refund within 30 days of delivery. [1] Approved refunds are returned to the original payment method within 5 to 7 business days. [1] If an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it.",
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team.",
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "30 days"
+ },
+ {
+  "id": "C003",
+  "user_input": "Does the item have to be in its original packaging for a refund?",
+  "response": "The item must be unused and in its original packaging. [1] Approved refunds are returned to the original payment method within 5 to 7 business days. [1] If an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "original packaging"
+ },
+ {
+  "id": "C004",
+  "user_input": "Who reviews refund requests before they are approved?",
+  "response": "Every refund request is reviewed by a team member before it is approved. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it.",
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "team member"
+ },
+ {
+  "id": "C005",
+  "user_input": "How long until an approved refund reaches my payment method?",
+  "response": "Approved refunds are returned to the original payment method within 5 to 7 business days. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "5 to 7 business days"
+ },
+ {
+  "id": "C006",
+  "user_input": "Are gift cards refundable?",
+  "response": "Gift cards, downloadable software licences and clearance items marked as final sale are not refundable. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "gift cards"
+ },
+ {
+  "id": "C007",
+  "user_input": "Can I get my money back on clearance final sale items?",
+  "response": "Gift cards, downloadable software licences and clearance items marked as final sale are not refundable. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "final sale"
+ },
+ {
+  "id": "C008",
+  "user_input": "What should I do if my item arrives damaged?",
+  "response": "If an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it.",
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "48 hours"
+ },
+ {
+  "id": "C009",
+  "user_input": "How long does standard shipping take?",
+  "response": "Standard shipping takes 3 to 5 business days. [1] Express shipping takes 1 to 2 business days. [1] Standard shipping is free for orders over 50 USD. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team.",
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "3 to 5 business days"
+ },
+ {
+  "id": "C010",
+  "user_input": "How fast is express shipping?",
+  "response": "Express shipping takes 1 to 2 business days. [1] Express shipping costs 14.99 USD. [1] Standard shipping takes 3 to 5 business days. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "1 to 2 business days"
+ },
+ {
+  "id": "C011",
+  "user_input": "When is standard shipping free?",
+  "response": "Standard shipping is free for orders over 50 USD. [1] Standard shipping takes 3 to 5 business days. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team.",
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "over 50"
+ },
+ {
+  "id": "C012",
+  "user_input": "How much does express shipping cost?",
+  "response": "Express shipping costs 14.99 USD. [1] Express shipping takes 1 to 2 business days. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "14.99"
+ },
+ {
+  "id": "C013",
+  "user_input": "Which countries do you ship to internationally?",
+  "response": "We ship internationally to Canada, the United Kingdom, India and the European Union. [1] Orders can be cancelled only before they ship. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "Canada"
+ },
+ {
+  "id": "C014",
+  "user_input": "How long does international delivery take?",
+  "response": "International delivery takes 7 to 14 business days and customs duties are paid by the recipient. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team.",
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "7 to 14 business days"
+ },
+ {
+  "id": "C015",
+  "user_input": "Who pays customs duties on international orders?",
+  "response": "International delivery takes 7 to 14 business days and customs duties are paid by the recipient. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "recipient"
+ },
+ {
+  "id": "C016",
+  "user_input": "Until when can I cancel an order?",
+  "response": "Which order is this about? Please send the order number, for example ORD-1001.",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "before they ship"
+ },
+ {
+  "id": "C017",
+  "user_input": "How long is the product warranty?",
+  "response": "All Acme hardware carries a 12 month limited warranty covering manufacturing defects. [1] The warranty does not cover accidental damage, water damage or unauthorised repairs. [1] To claim under warranty, open a support ticket and include your order number and a description of the fault. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "12 month"
+ },
+ {
+  "id": "C018",
+  "user_input": "What does the warranty not cover?",
+  "response": "All Acme hardware carries a 12 month limited warranty covering manufacturing defects. [1] The warranty does not cover accidental damage, water damage or unauthorised repairs. [1] To claim under warranty, open a support ticket and include your order number and a description of the fault. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "water damage"
+ },
+ {
+  "id": "C019",
+  "user_input": "How do I make a warranty claim?",
+  "response": "To claim under warranty, open a support ticket and include your order number and a description of the fault. [1] All Acme hardware carries a 12 month limited warranty covering manufacturing defects. [1] The warranty does not cover accidental damage, water damage or unauthorised repairs. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "support ticket"
+ },
+ {
+  "id": "C020",
+  "user_input": "How long does the AcmeSound headphones battery last?",
+  "response": "The AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "30 hours"
+ },
+ {
+  "id": "C021",
+  "user_input": "How do I charge the AcmeSound wireless headphones?",
+  "response": "The AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "USB-C"
+ },
+ {
+  "id": "C022",
+  "user_input": "How do I reset my password?",
+  "response": "Select \"Forgot password\" on the sign-in page. [1] The reset link expires after 30 minutes and can be used once. [1]",
+  "retrieved_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference": "Forgot password"
+ },
+ {
+  "id": "C023",
+  "user_input": "How long is the password reset link valid?",
+  "response": "The reset link expires after 30 minutes and can be used once. [1] Select \"Forgot password\" on the sign-in page. [1]",
+  "retrieved_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference": "30 minutes"
+ },
+ {
+  "id": "C024",
+  "user_input": "Where can I change my phone number and company?",
+  "response": "Here are your account details.\nName: Priya Sharma\nEmail: priya@acme.example.com\nPhone: +91 98765 43210\nCompany: Sharma Studios",
+  "retrieved_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time.",
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference": "Profile"
+ },
+ {
+  "id": "C025",
+  "user_input": "What are your support hours?",
+  "response": "To claim under warranty, open a support ticket and include your order number and a description of the fault. [1] The AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C. [1] Our support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. [2]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C.",
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time.",
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Account help\n\n## Resetting your password\nSelect \"Forgot password\" on the sign-in page. The reset link expires after 30 minutes and can be used once.\n\n## Changing account details\nYou can edit your name, phone number and company on the Profile page.\n\n## Contacting support\nOur support team works Monday to Friday, 9 am to 6 pm Indian Standard Time. Ask the assistant for a human at any time."
+  ],
+  "reference": "Monday to Friday"
+ },
+ {
+  "id": "C026",
+  "user_input": "Is accidental damage covered under warranty?",
+  "response": "The warranty does not cover accidental damage, water damage or unauthorised repairs. [1]",
+  "retrieved_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C.",
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Product warranty\n\n## Coverage\nAll Acme hardware carries a 12 month limited warranty covering manufacturing defects.\n\n## Exclusions\nThe warranty does not cover accidental damage, water damage or unauthorised repairs.\n\n## Making a claim\nTo claim under warranty, open a support ticket and include your order number and a description of the fault.\n\n## Headphones battery\nThe AcmeSound wireless headphones provide up to 30 hours of battery life and charge fully in 2 hours using USB-C."
+  ],
+  "reference": "accidental damage"
+ },
+ {
+  "id": "C027",
+  "user_input": "What is the shipping policy for orders over fifty dollars?",
+  "response": "Standard shipping is free for orders over 50 USD. [1]",
+  "retrieved_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference_contexts": [
+   "# Shipping policy\n\n## Delivery times\nStandard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.\n\n## Shipping costs\nStandard shipping is free for orders over 50 USD. Express shipping costs 14.99 USD.\n\n## International shipping\nWe ship internationally to Canada, the United Kingdom, India and the European Union. International delivery takes 7 to 14 business days and customs duties are paid by the recipient.\n\n## Order cancellation\nOrders can be cancelled only before they ship. Cancellation requests are reviewed by our team."
+  ],
+  "reference": "free"
+ },
+ {
+  "id": "C028",
+  "user_input": "Can downloadable software licences be refunded?",
+  "response": "Gift cards, downloadable software licences and clearance items marked as final sale are not refundable. [1]",
+  "retrieved_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference_contexts": [
+   "# Refund policy\n\n## Refund window\nYou can request a refund within 30 days of delivery. The item must be unused and in its original packaging.\n\n## How refunds are processed\nEvery refund request is reviewed by a team member before it is approved. Approved refunds are returned to the original payment method within 5 to 7 business days.\n\n## Non-refundable items\nGift cards, downloadable software licences and clearance items marked as final sale are not refundable.\n\n## Damaged goods\nIf an item arrives damaged, report it within 48 hours of delivery with a photo and we will replace it or refund it."
+  ],
+  "reference": "not refundable"
+ }
+]
