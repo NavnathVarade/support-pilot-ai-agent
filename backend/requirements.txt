@@ -8,7 +8,7 @@ langchain-core==1.9.2
 langchain-text-splitters==1.2.0
 langfuse==5.3.0
 langgraph==1.2.25
-langgraph-checkpoint==4.3.2
+langgraph-checkpoint==4.4.2
 langgraph-checkpoint-postgres==3.2.1
 openai==3.66.0
 pgvector==0.5.1
