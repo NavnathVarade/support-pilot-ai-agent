@@ -1,4 +1,4 @@
 # Install in a separate virtualenv: RAGAS pins its own LangChain/datasets versions.
 ragas==0.4.4
-langchain-openai==1.8.8
+langchain-openai==1.8.11
 rapidfuzz==3.14.7
